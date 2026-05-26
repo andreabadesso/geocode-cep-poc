@@ -1,0 +1,13 @@
+# source data — fetched by download_parquets.sh
+*.parquet
+
+# generated artifact — rebuilt by build_sqlite.py
+ceps.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# python local env
+.venv/
+__pycache__/
+*.pyc
